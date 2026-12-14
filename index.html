@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpeakKey Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b2330; --muted: #5b6577; --accent: #7a3fb0; --rule: #e3e8f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #11161f; --text: #e6ebf3; --muted: #9aa5b8; --accent: #c99af0; --rule: #273041; }
+  }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SpeakKey Privacy Policy</h1>
+  <p class="meta">SpeakKey - AI Dictation &amp; Voice Typing, by ByteAcre &middot; Effective 11 December 2026 (version 1.0)</p>
+
+  <p>SpeakKey is a Windows app for dictation: you hold a key, speak, and when you let go your words are typed where your
+  cursor is. To turn speech into text it sends your recording to ByteAcre's server, which uses an AI service. This
+  policy explains what that involves. In short: <strong>your recordings and your text are processed only to give you
+  the result and are not kept</strong>, by ByteAcre or by the AI service. ByteAcre keeps only how many minutes each
+  subscription used.</p>
+
+  <h2>On your PC</h2>
+  <ul>
+    <li><strong>Microphone.</strong> The app records only while you hold the talk key (it starts a fraction of a second
+      after you press it). The recording is kept in memory, used only for that dictation, and then discarded. It is
+      never saved to a file.</li>
+    <li><strong>Keyboard.</strong> The app watches the keyboard only to notice when the talk key is pressed and released.
+      It does not store or send any keys you type.</li>
+    <li><strong>Clipboard.</strong> To put the text where your cursor is, the app briefly places it on the clipboard,
+      pastes it, and then puts back what your clipboard held before. The text is marked so that Windows does not keep
+      it in clipboard history. If the text can't be pasted (for example you switched to another window), it stays on
+      the clipboard for you to paste with Ctrl+V.</li>
+    <li><strong>Settings and log.</strong> Your settings (talk key, writing style, your "My words" list and other
+      options) are saved in a small file in the app's own folder, with a small troubleshooting log (start and exit
+      times and error messages; no recordings, no text, no words you dictated). The last dictation is kept in memory
+      only, so "Paste last dictation" works until you close the app. Windows removes the app's folder when you
+      uninstall it.</li>
+  </ul>
+
+  <h2>What is sent, and to whom</h2>
+  <p>When you dictate, the app sends to ByteAcre's server, over an encrypted connection:</p>
+  <ul>
+    <li>the recording (sound only, as long as you held the key);</li>
+    <li>your "My words" list, if you added any, and the writing style you chose (Clean, As spoken or Formal), so the
+      names and terms you care about are spelled right;</li>
+    <li>a pass the server gave the app earlier, which says your subscription is active.</li>
+  </ul>
+  <p>ByteAcre's server runs on <strong>Cloudflare</strong>. It sends the recording and your "My words" to
+  <strong>Groq</strong>, an AI service, which turns the speech into text; then, unless you chose "As spoken", it sends
+  that text, your "My words" and the style to Groq again to tidy it up. The result goes straight back to the app.
+  ByteAcre's server does not store the recording, the text or your "My words". ByteAcre uses Groq's zero data retention
+  setting, so Groq does not keep them either (see the
+  <a href="https://console.groq.com/docs/your-data">Groq data page</a>).</p>
+  <p>Like any internet service, Cloudflare and Groq see the network address the request comes from while they handle
+  it; ByteAcre does not store it. To stop abuse, the server counts requests from each address for one minute, using a
+  scrambled form of the address that is never turned back into the address and is forgotten after that minute.
+  Cloudflare keeps the server's own error messages for a few days to help fix problems;
+  they contain no recordings, no text and no "My words". See the
+  <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and the
+  <a href="https://groq.com/privacy-policy/">Groq Privacy Policy</a>.</p>
+
+  <h2>Your subscription</h2>
+  <p>To check whether you have an active SpeakKey subscription or free trial, the app asks Windows for a Microsoft
+  Store key and sends it to ByteAcre's server, which asks the Microsoft Store about your SpeakKey subscription. The
+  answer gives ByteAcre an anonymous subscription ID; ByteAcre never receives your name, email address or payment
+  details. The key itself is not stored. Purchases, free trials, renewals and cancellations are handled entirely by the
+  Microsoft Store under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.
+  You can cancel at any time in your Microsoft account (account.microsoft.com/services).</p>
+
+  <h2>What ByteAcre stores</h2>
+  <ul>
+    <li><strong>Minutes used</strong>, for each subscription and month: the anonymous subscription ID, the month, the
+      number of seconds dictated and the number of dictations. This is how the monthly limit (and the free trial's
+      limit) works and how the app can show "minutes used". It contains no recordings, text, words or contact
+      details.</li>
+    <li><strong>Daily totals</strong> for the whole service: the estimated AI cost and the number of dictations per
+      day, with no subscription IDs.</li>
+  </ul>
+  <p>These records are kept in a Cloudflare database for as long as ByteAcre runs SpeakKey. They are never sold or
+  shared, and ByteAcre does not use them for advertising or profiling.</p>
+
+  <h2>AI results</h2>
+  <p>The text is written by AI models from your speech, so it can contain mistakes; please check it before you send
+  it. If a result is wrong or inappropriate, tell us with <strong>Send feedback</strong> in the app (in the tray menu
+  and in Settings) or by email; we review every report.</p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>It has no account to create, no advertising, no analytics and no tracking.</li>
+    <li>It does not listen in the background: the microphone is used only while you hold the talk key, and Windows shows
+      the microphone icon while it is in use.</li>
+    <li>It does not sell or share your information, and nothing you dictate is used to train AI models by ByteAcre.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>You decide when the microphone is used, by holding the talk key. You can turn the microphone off for the app in
+      Windows Settings &gt; Privacy &amp; security &gt; Microphone.</li>
+    <li>You can change or clear "My words" in the app at any time.</li>
+    <li>Uninstalling the app removes everything it stored on your PC.</li>
+    <li>For questions about the minutes ByteAcre stores for your subscription, or to ask for them to be deleted, email
+      us. Because ByteAcre only knows an anonymous subscription ID, we will explain how to find it.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>SpeakKey is not directed at children under 13, and ByteAcre does not knowingly collect information from
+  them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:byteacre.support@gmail.com">byteacre.support@gmail.com</a>.</p>
+
+  <footer>&copy; 2026 ByteAcre</footer>
+</main>
+</body>
+</html>
