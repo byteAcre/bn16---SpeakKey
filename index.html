@@ -27,13 +27,13 @@
 <body>
 <main>
   <h1>SpeakKey Privacy Policy</h1>
-  <p class="meta">SpeakKey - AI Dictation &amp; Voice Typing, by ByteAcre &middot; Effective 11 December 2026 (version 1.0)</p>
+  <p class="meta">SpeakKey - AI Dictation &amp; Voice Typing, by ByteAcre &middot; Effective 30 December 2026 (version 1.1)</p>
 
   <p>SpeakKey is a Windows app for dictation: you hold a key, speak, and when you let go your words are typed where your
   cursor is. To turn speech into text it sends your recording to ByteAcre's server, which uses an AI service. This
   policy explains what that involves. In short: <strong>your recordings and your text are processed only to give you
   the result and are not kept</strong>, by ByteAcre or by the AI service. ByteAcre keeps only how many minutes each
-  subscription used.</p>
+  subscription, or each copy of the app on the free plan, used.</p>
 
   <h2>On your PC</h2>
   <ul>
@@ -46,6 +46,8 @@
       pastes it, and then puts back what your clipboard held before. The text is marked so that Windows does not keep
       it in clipboard history. If the text can't be pasted (for example you switched to another window), it stays on
       the clipboard for you to paste with Ctrl+V.</li>
+    <li><strong>Installation number.</strong> The app makes a random number once and keeps it with its settings, so the
+      free plan's weekly minutes can be counted without an account. It is not made from anything about you or your PC.</li>
     <li><strong>Settings and log.</strong> Your settings (talk key, writing style, your "My words" list and other
       options) are saved in a small file in the app's own folder, with a small troubleshooting log (start and exit
       times and error messages; no recordings, no text, no words you dictated). The last dictation is kept in memory
@@ -59,8 +61,11 @@
     <li>the recording (sound only, as long as you held the key);</li>
     <li>your "My words" list, if you added any, and the writing style you chose (Clean, As spoken or Formal), so the
       names and terms you care about are spelled right;</li>
-    <li>a pass the server gave the app earlier, which says your subscription is active.</li>
+    <li>a pass the server gave the app earlier, which says that you are on the free plan or that your
+      subscription is active.</li>
   </ul>
+  <p>Now and then, to renew that pass, the app also sends its random installation number and the Store key described
+  under "Your subscription".</p>
   <p>ByteAcre's server runs on <strong>Cloudflare</strong>. It sends the recording and your "My words" to
   <strong>Groq</strong>, an AI service, which turns the speech into text; then, unless you chose "As spoken", it sends
   that text, your "My words" and the style to Groq again to tidy it up. The result goes straight back to the app.
@@ -68,8 +73,9 @@
   setting, so Groq does not keep them either (see the
   <a href="https://console.groq.com/docs/your-data">Groq data page</a>).</p>
   <p>Like any internet service, Cloudflare and Groq see the network address the request comes from while they handle
-  it; ByteAcre does not store it. To stop abuse, the server counts requests from each address for one minute, using a
-  scrambled form of the address that is never turned back into the address and is forgotten after that minute.
+  it. ByteAcre does not store the address itself. To stop abuse, the server counts requests from each address for one
+  minute and, for the free plan, the minutes used per address each week. It uses a scrambled form of the address (a
+  salted hash), which ByteAcre does not turn back into the address; the weekly counts are deleted within about two weeks.
   Cloudflare keeps the server's own error messages for a few days to help fix problems;
   they contain no recordings, no text and no "My words". See the
   <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and the
@@ -89,10 +95,14 @@
       number of seconds dictated and the number of dictations. This is how the monthly limit (and the free trial's
       limit) works and how the app can show "minutes used". It contains no recordings, text, words or contact
       details.</li>
+    <li><strong>Free plan minutes</strong>, for each week: a scrambled form of the random installation number, and of
+      the network address, each with the seconds dictated and the number of dictations. This is how the weekly free
+      minutes work and how one person is kept from using everybody's. They are deleted within about two weeks.</li>
     <li><strong>Daily totals</strong> for the whole service: the estimated AI cost and the number of dictations per
       day, with no subscription IDs.</li>
   </ul>
-  <p>These records are kept in a Cloudflare database for as long as ByteAcre runs SpeakKey. They are never sold or
+  <p>The subscription minutes and the daily totals are kept in a Cloudflare database for as long as ByteAcre runs
+  SpeakKey; the free plan counts only as long as described above. They are never sold or
   shared, and ByteAcre does not use them for advertising or profiling.</p>
 
   <h2>AI results</h2>
